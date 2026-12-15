@@ -2,7 +2,7 @@
   "name": "api",
   "version": "0.0.1",
   "description": "API de Barbería Filo: reservas, disponibilidad y panel",
-  "author": "Nataly Porras",
+  "author": "Mijhali",
   "private": true,
   "license": "UNLICENSED",
   "type": "module",
